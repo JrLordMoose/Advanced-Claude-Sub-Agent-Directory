@@ -385,7 +385,8 @@ Want to add a template? We welcome contributions!
 
 A companion reference site documenting a working suite of Claude Code skills for **building games with AI** — the same philosophy as this directory, applied to one domain end to end.
 
-📖 **[ThiinkMG/claude-gamedev-skills](https://github.com/ThiinkMG/claude-gamedev-skills)**
+📖 **Reference:** [ThiinkMG/claude-gamedev-skills](https://github.com/ThiinkMG/claude-gamedev-skills)
+🎓 **Guided course:** [Game Dev Learning Center](https://whimsical-shock-d5d.notion.site/Game-Dev-Learning-Center-42aeeb9638a081269c59fd227727e5fd) (Notion)
 
 ### What it covers
 
@@ -413,6 +414,7 @@ Plus seven universal agents — session logging, security auditing, secrets mana
 | [Slash Command Glossary](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/slash-commands.md) | Every command on one page |
 | [Augment & Tailor](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/augment-and-tailor.md) | Copy-paste prompts for adapting skills to your own project |
 | [Page template](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/_template.md) | The 13-section structure, if you want to reuse it |
+| [Learning Center](https://whimsical-shock-d5d.notion.site/Game-Dev-Learning-Center-42aeeb9638a081269c59fd227727e5fd) | The same material taught in order, beginner to shipped |
 
 ---
 
