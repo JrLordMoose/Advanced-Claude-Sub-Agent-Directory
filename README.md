@@ -381,6 +381,43 @@ Want to add a template? We welcome contributions!
 - Describe use case and benefits
 - Include example implementations if possible
 
+## 🎮 Related: Claude Game Dev Skills
+
+A companion reference site documenting a working suite of Claude Code skills for **building games with AI** — the same philosophy as this directory, applied to one domain end to end.
+
+📖 **Reference:** [ThiinkMG/claude-gamedev-skills](https://github.com/ThiinkMG/claude-gamedev-skills)
+🎓 **Guided course:** [Game Dev Learning Center](https://whimsical-shock-d5d.notion.site/Game-Dev-Learning-Center-42aeeb9638a081269c59fd227727e5fd) (Notion)
+
+### What it covers
+
+| Layer | Skill | Does |
+|---|---|---|
+| **Front door** | `/start-game-dev` | Asks one question, routes to the right skill. No work of its own |
+| **Workspace** | `/49-game-dev` | Creates, lists, resumes, renames and moves game projects |
+| **Decisions** | `/ai-gamedev-workflow` | Eight-question intake, per-project context, and answers from 27 analysed tutorial videos |
+
+Plus seven universal agents — session logging, security auditing, secrets management, video editing, storytelling, legal workflows and deep research — and an overview of a 78-skill project template that lands inside every new game.
+
+### Why it might be useful here
+
+- **A router pattern worth stealing.** One front-door skill that asks a single question and dispatches, so users never have to remember which of a dozen commands they want. Applicable to any large agent collection — including this one.
+- **A consistent page template.** Every skill is documented in the same 13 sections, so a reader can jump straight to "when *not* to use this" or "things to keep in mind" without re-reading the page.
+- **Trigger-collision notes.** What actually happens when two skills claim overlapping phrases, how to narrow one without breaking its explicit slash command, and how to test the result.
+- **Honest install-state reporting.** Every tool says whether it is installed, proven elsewhere, or unavailable — because "configured" and "working" are not the same thing.
+- **Per-project tailoring that doesn't leak.** Each project answers the intake fresh, so earlier choices never silently constrain a new one.
+
+### Start here
+
+| Page | For |
+|---|---|
+| [Quick Setup Guide](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/setup.md) | Install to first workflow |
+| [Slash Command Glossary](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/slash-commands.md) | Every command on one page |
+| [Augment & Tailor](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/augment-and-tailor.md) | Copy-paste prompts for adapting skills to your own project |
+| [Page template](https://github.com/ThiinkMG/claude-gamedev-skills/blob/main/docs/_template.md) | The 13-section structure, if you want to reuse it |
+| [Learning Center](https://whimsical-shock-d5d.notion.site/Game-Dev-Learning-Center-42aeeb9638a081269c59fd227727e5fd) | The same material taught in order, beginner to shipped |
+
+---
+
 ## 📜 License
 
 MIT License - Feel free to use these templates in your projects!
